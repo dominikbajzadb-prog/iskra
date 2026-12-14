@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="sk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#212121" />
+    <link rel="icon" type="image/svg+xml" href="./iskra-v2.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./iskra-v2-192.png" />
+    <link rel="apple-touch-icon" href="./iskra-v2-192.png" />
+    <meta name="apple-mobile-web-app-title" content="Iskra" />
+    <title>Iskra</title>
+    <script>
+      // Tmavý režim ešte pred vykreslením (bez bliknutia) – rovnaká logika ako src/komponenty/tema.ts.
+      try {
+        var t = localStorage.getItem('tema');
+        var tmava = t === 'tmava' || (t !== 'svetla' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.tema = tmava ? 'tmava' : 'svetla';
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-BL8_ECD-.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B1UnCHke.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
